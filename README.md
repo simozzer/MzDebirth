@@ -574,4 +574,4 @@ ReBirth and RB-338 are Propellerhead's; TB-303, SH-101, TR-808 and TR-909 are Ro
 and S950 are Akai's; Cubase is Steinberg's; Ableton Live is Ableton's; Mixed In Key is Mixed
 In Key LLC's. MzDebirth is an independent project and is not affiliated with any of them.
 
-An ALG SOFTWARE® project.
+ALG SOFTWARE® is a registered trademark of Simon Moscrop.
